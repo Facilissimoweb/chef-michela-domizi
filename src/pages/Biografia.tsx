@@ -18,7 +18,7 @@ export function Biografia() {
             <SectionHeading id="bio-h" eyebrow="La storia" title={BIO.title} />
             <div className="mt-8 grid gap-5 text-[17px] leading-relaxed text-muted">
               <p>{BIO.intro}</p>
-              <p>La cucina marchigiana di Michela Domizi nasce dalla campagna e dalla memoria rurale: materie prime di stagione, piccoli produttori locali e il rifiuto della chimica industriale.</p>
+              <p>La mia cucina nasce dalla campagna e dalla memoria rurale delle Marche: materie prime di stagione, piccoli produttori locali e il rifiuto della chimica industriale.</p>
             </div>
             <div className="mt-10 grid grid-cols-2 gap-x-8 gap-y-8 md:grid-cols-4">
               {HOME.about.stats.map((s) => (
