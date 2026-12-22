@@ -23,7 +23,7 @@ bun run typecheck
 
 ## Testi, dati e immagini
 
-- **`src/content.ts`** contiene tutti i testi, i servizi, i pacchetti, le FAQ e i segnaposto.
+- **`src/content.ts`** contiene tutti i testi, i servizi, le FAQ e i segnaposto.
 - I segnaposto visibili hanno la forma `[DA FORNIRE: ...]`: numero di telefono/WhatsApp, P.IVA, recensioni, date delle informative legali.
 - **Le schede fotografiche sono vuote.** In `IMAGES` ogni voce ha `src: null` e `label`: il sito mostra `[DA FORNIRE: foto — ...]`. Per aggiungere una foto, mettila in `public/images/` con un nome chiaro (es. `chef-ritratto.jpg`) e scrivi il percorso in `src`.
 - Le pagine sono in `src/pages/`, le rotte in `src/App.tsx`.

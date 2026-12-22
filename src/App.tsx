@@ -43,7 +43,6 @@ function Pages() {
           <Route path="servizi/:slug" element={<ServiceDetail />} />
           <Route path="filosofia" element={<Filosofia />} />
           <Route path="eventi" element={<Eventi />} />
-          
           <Route path="contatti" element={<Contatti />} />
           <Route path="preventivo" element={<Preventivo />} />
           <Route path="privacy" element={<Privacy />} />

@@ -36,7 +36,7 @@ export function Home() {
       <Philosophy />
       <Events />
       <Reviews />
-            <Arrival />
+      <Arrival />
     </>
   )
 }
