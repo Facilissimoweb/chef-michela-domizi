@@ -28,6 +28,22 @@ bun run typecheck
 - **Le schede fotografiche sono vuote.** In `IMAGES` ogni voce ha `src: null` e `label`: il sito mostra `[DA FORNIRE: foto — ...]`. Per aggiungere una foto, mettila in `public/images/` con un nome chiaro (es. `chef-ritratto.jpg`) e scrivi il percorso in `src`.
 - Le pagine sono in `src/pages/`, le rotte in `src/App.tsx`.
 
+## Prima della pubblicazione
+
+Dati da fornire, da cercare come `[DA FORNIRE: ...]` in `src/content.ts`:
+
+- numero di telefono/WhatsApp;
+- P.IVA;
+- testo, nome, città e servizio delle due recensioni;
+- data di aggiornamento di privacy e cookie;
+- periodo di conservazione dei dati;
+- conferma se mantenere Google Fonts o caricare i font dal sito.
+
+Altri passi:
+
+- aggiungere le foto in `public/images/` e compilare `src` in `IMAGES`;
+- impostare i secret del Worker per l'invio email (`RESEND_API_KEY`, `CONTACT_TO`, `CONTACT_FROM`).
+
 ## Invio email (modulo `/preventivo` e `/contatti`)
 
 Il Worker (`src/worker/index.ts`) espone `POST /api/contact`. L'endpoint convalida i dati e invia una email reale alla chef con l'API di [Resend](https://resend.com).
