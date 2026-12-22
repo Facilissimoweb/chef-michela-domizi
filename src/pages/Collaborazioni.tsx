@@ -2,7 +2,7 @@ import { PageHero } from '../components/PageHero'
 import { Section, SectionHeading } from '../components/Section'
 import { useDocumentTitle } from '../lib/useDocumentTitle'
 
-type MappingEvent = {
+type CollaborationEvent = {
   period: string
   event: string
   place: string
@@ -10,7 +10,7 @@ type MappingEvent = {
   role: string
 }
 
-const MAPPING_EVENTS: MappingEvent[] = [
+const MAPPING_EVENTS: CollaborationEvent[] = [
   {
     period: '17–20 settembre 2026',
     event: 'PanFest a Fromago (spazio Obrador en Vivo)',
