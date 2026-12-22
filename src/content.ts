@@ -64,7 +64,6 @@ export const NAV = {
     { to: '/servizi', label: 'Servizi', image: 'chefPrivato' as ImageKey },
     { to: '/filosofia', label: 'Filosofia', image: 'filosofia' as ImageKey },
     { to: '/eventi', label: 'Eventi', image: 'catering' as ImageKey },
-    { to: '/pacchetti', label: 'Pacchetti', image: 'cenaPrivata' as ImageKey },
     { to: '/contatti', label: 'Contatti', image: 'marche' as ImageKey },
   ],
 }
@@ -205,7 +204,6 @@ export const HOME = {
   },
   philosophy: { eyebrow: 'La filosofia del gusto', title: 'Stagioni, produttori, territorio', cta: 'Scopri la filosofia' },
   events: { eyebrow: 'Eventi e cene', title: 'Due modi per stare a tavola', cta: 'Tutti gli eventi' },
-  packages: { eyebrow: 'Pacchetti', title: 'Tre percorsi, un preventivo su misura', cta: 'Tutti i pacchetti' },
   arrival: { eyebrow: 'Dove lavoro', title: 'Dove lavoro', cta: 'Contatti e zona' },
 }
 
@@ -280,49 +278,6 @@ export const COOKING_CLASSES: { id: string; name: string; image: ImageKey; durat
     image: 'quattroMani',
     duration: 'Una serata',
     description: 'Una cena a quattro mani con un altro chef: due cucine che si incontrano in un menù condiviso.',
-  },
-]
-
-// ---------------------------------------------------------------------------
-// Pacchetti (/pacchetti). Nessun codice, nessuno sconto: solo richiesta preventivo.
-
-export type Package = {
-  id: string
-  name: string
-  image: ImageKey
-  badge: string
-  summary: string
-  perks: string[]
-  serviceSlug: string
-}
-
-export const PACKAGES: Package[] = [
-  {
-    id: 'cena-privata',
-    name: 'Cena Privata',
-    image: 'cenaPrivata',
-    badge: 'Su richiesta',
-    summary: 'Una cena su misura a casa tua, dal menù al servizio in tavola.',
-    perks: ['Menù costruito con te', 'Prodotti delle Marche di stagione', 'Cucina e servizio a domicilio'],
-    serviceSlug: 'chef-privato',
-  },
-  {
-    id: 'consulenza-strategica',
-    name: 'Consulenza Strategica',
-    image: 'consulenza',
-    badge: 'Su richiesta',
-    summary: 'Un percorso per ristoranti e trattorie: carta, materie prime e formazione della brigata.',
-    perks: ['Analisi della cucina attuale', 'Nuovo menù di stagione', 'Formazione della brigata'],
-    serviceSlug: 'consulenza-ristorazione',
-  },
-  {
-    id: 'evento-aziendale',
-    name: 'Evento Aziendale',
-    image: 'catering',
-    badge: 'Su richiesta',
-    summary: 'Catering d’autore e showcooking per cene aziendali, team building e presentazioni.',
-    perks: ['Proposta di menù su misura', 'Showcooking o cooking class', 'Coordinamento completo in loco'],
-    serviceSlug: 'eventi',
   },
 ]
 

@@ -5,7 +5,6 @@ import { useState } from 'react'
 import { ArrowLink, IconButton } from '../components/Button'
 import { Frame, FrameTitle } from '../components/Frame'
 import { Nav, StickyNav } from '../components/Nav'
-import { PackageCard } from '../components/PackageCard'
 import { Photo } from '../components/Photo'
 import { Quote } from '../components/Quote'
 import { RequestBar } from '../components/RequestBar'
@@ -13,7 +12,7 @@ import { Reveal } from '../components/Reveal'
 import { Container, Section, SectionHeading } from '../components/Section'
 import { ServiceCard } from '../components/ServiceCard'
 import { Stat } from '../components/Stat'
-import { AREAS, EVENT_FORMATS, HERO, HOME, PACKAGES, PHILOSOPHY, REVIEWS_TITLE, SERVICES, TESTIMONIALS } from '../content'
+import { AREAS, EVENT_FORMATS, HERO, HOME, PHILOSOPHY, REVIEWS_TITLE, SERVICES, TESTIMONIALS } from '../content'
 import { useDocumentTitle } from '../lib/useDocumentTitle'
 
 export function Home() {
@@ -37,8 +36,7 @@ export function Home() {
       <Philosophy />
       <Events />
       <Reviews />
-      <Packages />
-      <Arrival />
+            <Arrival />
     </>
   )
 }
@@ -172,21 +170,6 @@ function Reviews() {
         )}
       </Container>
     </section>
-  )
-}
-
-function Packages() {
-  return (
-    <Section labelledBy="packages-title">
-      <SectionHeading id="packages-title" eyebrow={HOME.packages.eyebrow} title={HOME.packages.title} action={<ArrowLink to="/pacchetti">{HOME.packages.cta}</ArrowLink>} />
-      <div className="mt-14 grid gap-14 md:grid-cols-3 md:gap-10">
-        {PACKAGES.map((p, i) => (
-          <Reveal key={p.id} delay={i * 0.08}>
-            <PackageCard pkg={p} />
-          </Reveal>
-        ))}
-      </div>
-    </Section>
   )
 }
 

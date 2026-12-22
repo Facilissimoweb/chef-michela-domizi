@@ -6,8 +6,8 @@ per ristoranti, eventi e catering tra Macerata e Civitanova Marche.
 
 ## Rotte
 
-- `/` home a sezioni (hero con barra richiesta rapida, chi è la chef, servizi, filosofia, eventi, recensione, pacchetti, dove lavoro)
-- `/biografia`, `/filosofia`, `/servizi`, `/servizi/[slug]`, `/eventi`, `/pacchetti`
+- `/` home a sezioni (hero con barra richiesta rapida, chi è la chef, servizi, filosofia, eventi, recensione, dove lavoro)
+- `/biografia`, `/filosofia`, `/servizi`, `/servizi/[slug]`, `/eventi`
 - `/contatti` (recapiti, mappa delle Marche, modulo, FAQ)
 - `/preventivo` (modulo in 6 passi: servizio, descrizione, budget 300–10.000 €, tempistica 1 settimana–1 anno, contatti, privacy)
 - `/privacy`, `/cookie`, pagina 404
