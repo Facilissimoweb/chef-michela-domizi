@@ -3,7 +3,6 @@ import { AnimatePresence, motion } from 'motion/react'
 import { useState } from 'react'
 
 import { ArrowLink, IconButton } from '../components/Button'
-import { ExperienceCard } from '../components/ExperienceCard'
 import { Frame, FrameTitle } from '../components/Frame'
 import { Nav, StickyNav } from '../components/Nav'
 import { PackageCard } from '../components/PackageCard'
@@ -14,7 +13,7 @@ import { Reveal } from '../components/Reveal'
 import { Container, Section, SectionHeading } from '../components/Section'
 import { ServiceCard } from '../components/ServiceCard'
 import { Stat } from '../components/Stat'
-import { AREAS, EVENT_FORMATS, EXPERIENCES, HERO, HOME, PACKAGES, PHILOSOPHY, REVIEWS_TITLE, SERVICES, TESTIMONIALS } from '../content'
+import { AREAS, EVENT_FORMATS, HERO, HOME, PACKAGES, PHILOSOPHY, REVIEWS_TITLE, SERVICES, TESTIMONIALS } from '../content'
 import { useDocumentTitle } from '../lib/useDocumentTitle'
 
 export function Home() {
@@ -37,7 +36,6 @@ export function Home() {
       <Services />
       <Philosophy />
       <Events />
-      <Experiences />
       <Reviews />
       <Packages />
       <Arrival />
@@ -140,20 +138,6 @@ function Events() {
           </Reveal>
         ))}
       </div>
-    </Section>
-  )
-}
-
-function Experiences() {
-  return (
-    <Section labelledBy="exp-title">
-      <SectionHeading id="exp-title" eyebrow={HOME.experiences.eyebrow} title={HOME.experiences.title} action={<ArrowLink to="/esperienze">{HOME.experiences.cta}</ArrowLink>} />
-      <div className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
-        {EXPERIENCES.map((item) => (
-          <ExperienceCard key={item.id} item={item} />
-        ))}
-      </div>
-      <p className="mt-10 text-[15px] text-muted">Tutte le esperienze sono su richiesta: scrivi per un preventivo su misura.</p>
     </Section>
   )
 }

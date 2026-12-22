@@ -6,7 +6,6 @@ import { Footer } from './components/Footer'
 import { MenuProvider } from './components/MenuDrawer'
 import { Biografia } from './pages/Biografia'
 import { Contatti } from './pages/Contatti'
-import { Esperienze } from './pages/Esperienze'
 import { Eventi } from './pages/Eventi'
 import { Filosofia } from './pages/Filosofia'
 import { Home } from './pages/Home'
@@ -45,7 +44,7 @@ function Pages() {
           <Route path="servizi/:slug" element={<ServiceDetail />} />
           <Route path="filosofia" element={<Filosofia />} />
           <Route path="eventi" element={<Eventi />} />
-          <Route path="esperienze" element={<Esperienze />} />
+          
           <Route path="pacchetti" element={<Pacchetti />} />
           <Route path="contatti" element={<Contatti />} />
           <Route path="preventivo" element={<Preventivo />} />
