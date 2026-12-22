@@ -46,7 +46,7 @@ Altri passi:
 
 ## Invio email (modulo `/preventivo` e `/contatti`)
 
-Il Worker (`src/worker/index.ts`) espone `POST /api/contact`. L'endpoint convalida i dati e invia una email reale alla chef con l'API di [Resend](https://resend.com).
+Il Worker (`src/worker/index.ts`) espone `POST /api/contact`. L'endpoint convalida i dati e invia una email reale alla chef con l'API di [Resend](https://resend.com). La logica comune sta in `src/server/contact.ts`.
 
 1. Crea un account su Resend e una chiave API.
 2. Copia `.env.example` in `.env` e inserisci `RESEND_API_KEY` per lo sviluppo locale. `.env` è escluso da Git.
@@ -60,6 +60,20 @@ Il Worker (`src/worker/index.ts`) espone `POST /api/contact`. L'endpoint convali
 
 Se la chiave manca o l'invio fallisce, l'endpoint risponde con un errore (503/502) e il modulo mostra il messaggio: nessuna schermata di successo e i dati restano nel modulo. Nessun dato viene salvato in un database.
 
-## Deploy con Freebuff Sites
+## Deploy su Cloudflare Workers e Freebuff Sites
 
 Dopo `bun run build`, pubblica la cartella con `deploy.json` (punta a `dist/client` e `dist/chef_michela_domizi/index.js`).
+
+## Deploy su Vercel
+
+Il progetto è pronto anche per Vercel:
+
+- `vercel.json` imposta il comando di build `npm run build:vercel` e la cartella di output `dist/client`;
+- `vite.vercel.config.ts` compila il solo sito statico (senza plugin Cloudflare);
+- la rotta `/api/contact` gira come funzione serverless in `api/contact.ts`, che usa la stessa logica di `src/server/contact.ts`.
+
+Passi:
+
+1. In Vercel importa il repository `Facilissimoweb/chef-michela-domizi`, branch `main`, Root Directory `.`. Se il progetto Vercel punta a un altro repository con nome simile, scollegalo e importa quello giusto.
+2. In Settings → Environment Variables imposta `RESEND_API_KEY`, `CONTACT_TO` e `CONTACT_FROM` (gli stessi valori del Worker).
+3. Avvia il deploy. Senza `RESEND_API_KEY` il modulo risponde 503 e mostra un errore: nessun falso successo.
