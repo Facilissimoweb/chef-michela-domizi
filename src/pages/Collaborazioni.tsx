@@ -111,16 +111,16 @@ const MAPPING_EVENTS: MappingEvent[] = [
   },
 ]
 
-export function MappaturaEventi() {
+export function Collaborazioni() {
   useDocumentTitle(
-    'Mappatura eventi e collaborazioni',
+    'Collaborazioni',
     'Eventi, progetti istituzionali e collaborazioni della chef Michela Domizi dal 2019 al 2026.',
   )
   return (
     <>
       <PageHero
         image="catering"
-        eyebrow="Mappatura eventi e collaborazioni"
+        eyebrow="Collaborazioni"
         title={['Eventi e', 'collaborazioni']}
         intro="Iniziative, progetti istituzionali e collaborazioni di Chef Michela Domizi dal 2019 al 2026, in ordine cronologico inverso."
         position="50% 50%"
@@ -237,7 +237,7 @@ export function MappaturaEventi() {
           id="archivio-h"
           eyebrow="Archivio storico"
           title="Il percorso a La Sella di Pitino (2019–2023)"
-          intro="Tappi precedenti più significative legate alla gestione della cucina del ristorante La Sella di Pitino di San Severino Marche, utili per documentare la continuità e il radicamento della chef sul territorio."
+          intro="Le tappe precedenti più significative legate alla gestione della cucina del ristorante La Sella di Pitino di San Severino Marche, utili per documentare la continuità e il radicamento della chef sul territorio."
         />
         <div className="mt-10 grid gap-8 text-[16px] leading-relaxed text-muted">
           <div>
@@ -279,41 +279,5 @@ export function MappaturaEventi() {
         </div>
       </Section>
 
-      {/* Note editoriali */}
-      <Section labelledBy="note-h">
-        <SectionHeading
-          id="note-h"
-          eyebrow="Note editoriali"
-          title="Verifiche consigliate prima della pubblicazione"
-          intro="Quattro dettagli che dalle fonti pubbliche risultano incompleti o da confermare direttamente con la chef."
-        />
-        <div className="mt-10 grid gap-6 text-[16px] leading-relaxed text-muted">
-          <div>
-            <h3 className="font-display text-[20px] text-ink">Ruolo attuale al Garden Bistrot NaturaSì di Corridonia</h3>
-            <p className="mt-2">
-              Dopo l’anteprima del marzo 2026 e la ricerca di personale per un’apertura prevista a novembre, alcuni blog e portali locali hanno riportato l’inaugurazione del Garden Bistrot NaturaSì presso il Corridomnia Shopping Park (via Mattei 177), senza però nominare direttamente la chef negli estratti di apertura. Conviene confermare con Michela Domizi la data esatta di avvio e la qualifica precisa da esporre in homepage.
-            </p>
-          </div>
-          <div>
-            <h3 className="font-display text-[20px] text-ink">Dettaglio della partecipazione a Onda d’Arte (2025)</h3>
-            <p className="mt-2">
-              I programmi pubblici confermano la presenza di Michela Domizi, ma non specificano il titolo dell’intervento o del menù presentato: può essere arricchito con una riga descrittiva fornita dalla chef.
-            </p>
-          </div>
-          <div>
-            <h3 className="font-display text-[20px] text-ink">Omissione dei dati amministrativi dell’evento di Venezia</h3>
-            <p className="mt-2">
-              Nel decreto pubblico AMAP sono riportati dettagli fiscali e contabili (numero fattura, regime forfettario, compenso di € 800,00, CIG e Partita IVA). Sul sito ufficiale conviene mantenere esclusivamente il contesto istituzionale, la data e la sede (Casa Cinema Giovani).
-            </p>
-          </div>
-          <div>
-            <h3 className="font-display text-[20px] text-ink">Datazione di due voci minori</h3>
-            <p className="mt-2">
-              È utile integrare l’anno esatto della tappa di Le Donne del Vino a La Sella di Pitino e le date di pubblicazione dei video Molinos del Duero, così come verificare l’eventuale aggiunta di immagini ufficiali dei piatti e dei crediti fotografici di ogni evento.
-            </p>
-          </div>
-        </div>
-      </Section>
     </>
-  )
-}
+  )}

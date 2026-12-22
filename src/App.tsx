@@ -7,7 +7,7 @@ import { MenuProvider } from './components/MenuDrawer'
 import { Biografia } from './pages/Biografia'
 import { Contatti } from './pages/Contatti'
 import { Eventi } from './pages/Eventi'
-import { MappaturaEventi } from './pages/MappaturaEventi'
+import { Collaborazioni } from './pages/Collaborazioni'
 import { Filosofia } from './pages/Filosofia'
 import { Home } from './pages/Home'
 import { Cookie, Privacy } from './pages/Legal'
@@ -44,7 +44,7 @@ function Pages() {
           <Route path="servizi/:slug" element={<ServiceDetail />} />
           <Route path="filosofia" element={<Filosofia />} />
           <Route path="eventi" element={<Eventi />} />
-          <Route path="mappatura-eventi" element={<MappaturaEventi />} />
+          <Route path="collaborazioni" element={<Collaborazioni />} />
           
           <Route path="contatti" element={<Contatti />} />
           <Route path="preventivo" element={<Preventivo />} />
