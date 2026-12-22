@@ -29,8 +29,11 @@ export function Home() {
           <p className="caps mb-5 text-white/85">{HERO.eyebrow}</p>
           <FrameTitle lines={HERO.titleLines} />
         </div>
-        <RequestBar className="mx-3 mb-3 md:mx-[54px] md:mb-[43px]" />
+        <RequestBar className="hidden md:block mx-[54px] mb-[43px]" />
       </Frame>
+      <div className="md:hidden bg-dusk px-4 py-6">
+        <RequestBar className="mx-0" />
+      </div>
       <About />
       <Services />
       <Philosophy />
