@@ -29,7 +29,7 @@ export function PageHero({
         <Nav />
         <div className="flex flex-1 flex-col items-center justify-center px-5 pb-10 text-center text-white">
           {eyebrow && <p className="caps mb-6 animate-fade-up text-white/85">{eyebrow}</p>}
-          <FrameTitle lines={title} className="!text-[clamp(1.85rem,0.9rem+4.4vw,4.8rem)]" />
+          <FrameTitle lines={title} />
           {intro && <div className="mt-6 max-w-xl animate-fade-up text-[17px] text-white/90 [animation-delay:400ms]">{intro}</div>}
         </div>
         {children}

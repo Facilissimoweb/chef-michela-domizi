@@ -6,7 +6,7 @@ import { cx } from '../lib/cx'
 /** Il wordmark: il nome in corsivo serif da display. */
 export function Logo({ className, full = false, asLink = true }: { className?: string; full?: boolean; asLink?: boolean }) {
   const mark = (
-    <span className={cx('font-display-italic text-[19px] leading-none md:text-[25px] !font-medium tracking-[-0.01em]', className)}>
+    <span className={cx('font-display-italic text-[18px] leading-none md:text-[25px] !font-medium tracking-[-0.01em]', className)}>
       {full ? SITE.name : SITE.wordmark}
       {!full && <span className="sr-only">, Chef Michela Domizi, home</span>}
     </span>

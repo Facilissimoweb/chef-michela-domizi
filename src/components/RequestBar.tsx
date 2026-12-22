@@ -94,7 +94,7 @@ export function RequestBar({ initial = DEFAULT_REQUEST, className, children }: {
       }}
       aria-label="Richiesta rapida"
       aria-describedby={error ? errorId : undefined}
-      className={cx('on-dark glass relative grid gap-4 px-5 py-5 text-white md:grid-cols-3 md:gap-x-10 md:px-10 md:py-7 lg:grid-cols-[1fr_1fr_1fr_auto] lg:items-end lg:gap-8 lg:px-12 xl:gap-[54px] xl:px-[99px] xl:pt-[27px] xl:pb-[22px]', className)}
+      className={cx('on-dark glass relative grid gap-3 px-4 py-4 text-white md:grid-cols-3 md:gap-x-10 md:px-10 md:py-7 lg:grid-cols-[1fr_1fr_1fr_auto] lg:items-end lg:gap-8 lg:px-12 xl:gap-[54px] xl:px-[99px] xl:pt-[27px] xl:pb-[22px]', className)}
     >
       <Popover
         label="Scegli il servizio"
