@@ -64,6 +64,7 @@ export const NAV = {
     { to: '/servizi', label: 'Servizi', image: 'chefPrivato' as ImageKey },
     { to: '/filosofia', label: 'Filosofia', image: 'filosofia' as ImageKey },
     { to: '/eventi', label: 'Eventi', image: 'catering' as ImageKey },
+    { to: '/mappatura-eventi', label: 'Mappatura', image: 'catering' as ImageKey },
     { to: '/contatti', label: 'Contatti', image: 'marche' as ImageKey },
   ],
 }
