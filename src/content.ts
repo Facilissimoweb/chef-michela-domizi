@@ -185,7 +185,7 @@ export const HOME = {
     eyebrow: 'Chi è la chef',
     title: 'Cucina rurale contemporanea delle Marche, senza scorciatoie.',
     body: [
-      'Sono nata nel 1976 a Civitanova Marche, sulla costa adriatica. Autodidatta, ho maturato oltre trent’anni di esperienza in cucina, e oggi sono Chef Ambassador dell’Università del Territorio Marchigiano.',
+      'Sono nata nel 1976 a Civitanova Marche, sulla costa adriatica. Da oltre +30 anni coltivo un percorso straordinario come Chef e Consulente Culinaria, e oggi sono Chef Ambassador dell’Università del Territorio Marchigiano.',
       'La mia cucina nasce dalla memoria rurale delle Marche: stagionalità biologica, piccoli produttori locali e il rifiuto della chimica industriale. Il piatto identitario sono i tortellini di caccia, zafferano di Matelica e tartufo nero.',
     ],
     cta: 'Leggi la biografia',
@@ -210,17 +210,17 @@ export const HOME = {
 export const BIO = {
   eyebrow: 'Biografia',
   title: 'Oltre trent’anni di cucina, una vita nelle Marche.',
-  intro: 'Sono nata nel 1976 a Civitanova Marche, sulla costa adriatica. Autodidatta, ho maturato oltre trent’anni di esperienza in cucina, e oggi sono Chef Ambassador dell’Università del Territorio Marchigiano. Portare la cucina marchigiana oltre i confini della regione è il mio onore e la mia missione.',
+  intro: 'La mia cucina racconta trent’anni di rispetto sacro per la materia prima, per i piccoli agricoltori e per il profumo della terra marchigiana.',
   image: 'ritratto' as ImageKey,
   image2: 'biografia' as ImageKey,
   timeline: [
-    { year: '1976', title: 'Civitanova Marche', body: 'Nasco nel 1976 a Civitanova Marche, sulla costa adriatica. La cucina di casa e la memoria rurale delle colline sono il mio primo libro di ricette, il fondamento di tutto ciò che ho costruito.' },
-    { year: 'Anni ’90', title: 'Bar e marketing', body: 'Lavoro nel mondo dei bar e del marketing. Sono anni di contatto con il pubblico e con i prodotti del territorio, un apprendistato prezioso per la cucina che verrà.' },
-    { year: '2013', title: 'La Sella di Pitino', body: 'Nel 2013 giungo a La Sella di Pitino, tra le colline marchigiane. È qui che la cucina rurale contemporanea diventa il mio linguaggio, il mio segno distintivo.' },
-    { year: 'Oggi', title: 'Chef Ambassador', body: 'Oggi sono chef autodidatta e Chef Ambassador dell’Università del Territorio Marchigiano. Lavoro tra Macerata e Civitanova Marche, e porto la cucina marchigiana anche oltre i confini della regione.' },
+    { year: '1976', title: 'Le Origini a Civitanova Marche', body: 'Nasco e cresco all’interno dell’attività alberghiera e di ristorazione di famiglia. Qui apprendo i primi segreti del servizio, l’odore dei sughi domenicali e il valore inestimabile dell’accoglienza calorosa.' },
+    { year: '1993–97', title: 'Bar, Marketing e Orizzonti', body: 'Anni trascorsi esplorando la gestione operativa del bar e la comunicazione. Un tassello fondamentale che mi insegna a comprendere il cliente, a curare l’estetica del servizio e l’empatia dell’esperienza complessiva.' },
+    { year: '2013', title: 'La Sella di Pitino', body: 'Fondo “La Sella di Pitino”, un’esperienza culinaria magica dove affino la mia personale filosofia culinaria rurale contemporanea, sperimentando quotidianamente sul campo l’incontro tra fuoco, terra e memoria marchigiana.' },
+    { year: 'Oggi', title: 'Chef Ambassador & Consulente', body: 'Attiva su tutto il territorio come Chef a domicilio di lusso, docente e consulente. Promuovo la cucina etica marchigiana attraverso cene esclusive, eventi ed incontri di formazione strategica.' },
   ],
-  dishTitle: 'Il piatto identitario',
-  dish: 'Tortellini di caccia, zafferano di Matelica e tartufo nero: la memoria rurale delle Marche in un piatto contemporaneo. È il piatto che meglio racconta la mia cucina.',
+  dishTitle: 'Piatto Identitario: Tortellini di Caccia e Tartufo',
+  dish: 'Un piatto che è una dichiarazione d’amore: la caccia boschiva sposa l’oro giallo dello Zafferano di Matelica e le lamelle nobili di Tartufo Nero. La sfoglia è tirata rigorosamente al mattarello come facevano le nonne marchigiane, mentre la farcitura è robusta, profumata e ancestrale.',
 }
 
 // ---------------------------------------------------------------------------
