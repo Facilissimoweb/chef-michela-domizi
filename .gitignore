@@ -8,6 +8,9 @@ dist
 *.tsbuildinfo
 coverage
 
+# Lockfile generato da bun install
+bun.lock
+
 # Segreti e ambiente (restano solo gli esempi)
 .env
 .env.*
