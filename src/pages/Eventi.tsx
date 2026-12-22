@@ -58,6 +58,12 @@ export function Eventi() {
           <p className="mt-4 text-sm text-white/70">Ti rispondo personalmente via email o WhatsApp con una proposta. Il preventivo è gratuito e senza impegno.</p>
         </div>
       </Section>
+      <Section labelledBy="collaborazioni-h">
+        <SectionHeading id="collaborazioni-h" eyebrow="Collaborazioni" title="La mappa delle collaborazioni" intro="Scopri tutti gli eventi, i progetti istituzionali e le collaborazioni di Chef Michela Domizi dal 2019 al 2026." />
+        <div className="mt-8">
+          <ArrowLink to="/collaborazioni">Vedi la mappa delle collaborazioni</ArrowLink>
+        </div>
+      </Section>
     </>
   )
 }
