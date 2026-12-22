@@ -10,7 +10,7 @@ type CollaborationEvent = {
   role: string
 }
 
-const MAPPING_EVENTS: CollaborationEvent[] = [
+const COLLABORATION_EVENTS: CollaborationEvent[] = [
   {
     period: '17–20 settembre 2026',
     event: 'PanFest a Fromago (spazio Obrador en Vivo)',
@@ -146,7 +146,7 @@ export function Collaborazioni() {
               </tr>
             </thead>
             <tbody>
-              {MAPPING_EVENTS.map((e, i) => (
+              {COLLABORATION_EVENTS.map((e, i) => (
                 <tr key={i} className="border-b border-line/60 align-top">
                   <td className="py-4 pr-4 font-display text-[16px] text-brand-deep">{e.period}</td>
                   <td className="py-4 pr-4 font-medium">{e.event}</td>
