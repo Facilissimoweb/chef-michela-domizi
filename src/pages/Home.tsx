@@ -29,9 +29,8 @@ export function Home() {
           <p className="caps mb-5 text-white/85">{HERO.eyebrow}</p>
           <FrameTitle lines={HERO.titleLines} />
         </div>
-        <RequestBar className="hidden md:block mx-[54px] mb-[43px]" />
       </Frame>
-      <div className="md:hidden bg-dusk px-4 py-6">
+      <div className="bg-dusk px-4 py-6 md:-mt-[120px] md:bg-transparent md:px-[54px] md:pb-0">
         <RequestBar className="mx-0" />
       </div>
       <About />
@@ -133,7 +132,7 @@ function Events() {
           <Reveal key={v.id} delay={i * 0.1} className="group">
             <Photo image={v.image} ratio="3/2" zoom className="rounded-[var(--radius-xs)]" />
             <p className="caps mt-6 text-white/70">{v.kind}</p>
-            <h3 className="mt-2 font-display text-[34px]">{v.name}</h3>
+            <h3 className="mt-2 font-display text-[28px] md:text-[34px]">{v.name}</h3>
             <p className="mt-3 max-w-lg text-[16px] leading-relaxed text-white/75">{v.description}</p>
             <p className="mt-4 text-[15px] text-white/90">{v.includes.join(' · ')}</p>
           </Reveal>
@@ -148,7 +147,7 @@ function Reviews() {
   const t = TESTIMONIALS[i]
   const go = (d: number) => setI((i + d + TESTIMONIALS.length) % TESTIMONIALS.length)
   return (
-    <section aria-label="Recensioni" className="relative overflow-hidden bg-brand-soft py-20 md:py-28">
+    <section aria-label="Recensioni" className="relative overflow-hidden bg-brand-soft py-14 md:py-28">
       <Container className="grid gap-10 md:grid-cols-[1fr_auto] md:items-end">
         <div className="min-h-[260px] max-w-4xl md:min-h-[240px]">
           <p className="caps mb-8 text-brand-deep">{REVIEWS_TITLE}</p>
@@ -182,7 +181,7 @@ function Arrival() {
       <Frame image="marche" height="short" position="50% 55%" dim={0.25}>
         <div className="flex flex-1 flex-col items-center justify-center px-5 text-center">
           <p className="caps mb-5 text-white/85">{HOME.arrival.eyebrow}</p>
-          <FrameTitle as="h2" lines={['Dalle colline al mare']} />
+          <FrameTitle as="h2" lines={['Dalle colline al mare']} className="!text-title" />
           <ArrowLink to="/contatti" tone="light" className="mt-8">
             {HOME.arrival.cta}
           </ArrowLink>
