@@ -56,9 +56,6 @@ export function Eventi() {
             Richiedi preventivo: data, luogo, ospiti, occasione
           </ArrowLink>
           <p className="mt-4 text-sm text-white/70">Ti rispondo personalmente via email o WhatsApp con una proposta. Il preventivo è gratuito e senza impegno.</p>
-          <ArrowLink to="/esperienze" tone="light">
-            Tutte le esperienze
-          </ArrowLink>
         </div>
       </Section>
     </>

@@ -64,7 +64,6 @@ export const NAV = {
     { to: '/servizi', label: 'Servizi', image: 'chefPrivato' as ImageKey },
     { to: '/filosofia', label: 'Filosofia', image: 'filosofia' as ImageKey },
     { to: '/eventi', label: 'Eventi', image: 'catering' as ImageKey },
-    { to: '/esperienze', label: 'Esperienze', image: 'cookingClass' as ImageKey },
     { to: '/pacchetti', label: 'Pacchetti', image: 'cenaPrivata' as ImageKey },
     { to: '/contatti', label: 'Contatti', image: 'marche' as ImageKey },
   ],
@@ -206,7 +205,6 @@ export const HOME = {
   },
   philosophy: { eyebrow: 'La filosofia del gusto', title: 'Stagioni, produttori, territorio', cta: 'Scopri la filosofia' },
   events: { eyebrow: 'Eventi e cene', title: 'Due modi per stare a tavola', cta: 'Tutti gli eventi' },
-  experiences: { eyebrow: 'Format ed esperienze', title: 'Esperienze su misura', cta: 'Tutte le esperienze' },
   packages: { eyebrow: 'Pacchetti', title: 'Tre percorsi, un preventivo su misura', cta: 'Tutti i pacchetti' },
   arrival: { eyebrow: 'Dove lavoro', title: 'Dove lavoro', cta: 'Contatti e zona' },
 }
@@ -283,29 +281,6 @@ export const COOKING_CLASSES: { id: string; name: string; image: ImageKey; durat
     duration: 'Una serata',
     description: 'Una cena a quattro mani con un altro chef: due cucine che si incontrano in un menù condiviso.',
   },
-]
-
-// ---------------------------------------------------------------------------
-// Esperienze (/esperienze). Tutte su richiesta: nessun prezzo.
-
-export const EXPERIENCE_CATEGORIES = ['Tutte', 'Cene', 'Corsi', 'Aziende', 'Collaborazioni'] as const
-
-export type Experience = {
-  id: string
-  name: string
-  category: Exclude<(typeof EXPERIENCE_CATEGORIES)[number], 'Tutte'>
-  image: ImageKey
-  duration: string
-  price: string
-  description: string
-  serviceSlug: string
-}
-
-export const EXPERIENCES: Experience[] = [
-  { id: 'cena-degustazione', name: 'Cena degustazione', category: 'Cene', image: 'cenaPrivata', duration: 'Una serata', price: 'Su richiesta', serviceSlug: 'chef-privato', description: 'Un menù a portate dedicato alla cucina rurale contemporanea delle Marche, costruito con i prodotti della stagione.' },
-  { id: 'cooking-class', name: 'Cooking Class e Team Building', category: 'Corsi', image: 'cookingClass', duration: 'Durata da concordare', price: 'Su richiesta', serviceSlug: 'eventi', description: 'Pasta fatta a mano, prodotti locali e memoria rurale: una lezione per imparare facendo, anche con la tua squadra di lavoro.' },
-  { id: 'showcooking', name: 'Showcooking', category: 'Aziende', image: 'showcooking', duration: 'Durata da concordare', price: 'Su richiesta', serviceSlug: 'eventi', description: 'Cucino dal vivo davanti agli ospiti e racconto i produttori e il territorio, dalla materia prima al piatto finito.' },
-  { id: 'cena-quattro-mani', name: 'Cena a quattro mani', category: 'Collaborazioni', image: 'quattroMani', duration: 'Una serata', price: 'Su richiesta', serviceSlug: 'chef-privato', description: 'Insieme a un altro chef per un menù condiviso: due cucine, due storie, una sola tavola.' },
 ]
 
 // ---------------------------------------------------------------------------
