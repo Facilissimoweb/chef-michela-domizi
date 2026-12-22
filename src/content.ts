@@ -180,7 +180,7 @@ export const PHILOSOPHY = {
 }
 
 // ---------------------------------------------------------------------------
-// Home
+// Biografia (/biografia)
 
 export const HOME = {
   about: {
@@ -210,9 +210,6 @@ export const HOME = {
   packages: { eyebrow: 'Pacchetti', title: 'Tre percorsi, un preventivo su misura', cta: 'Tutti i pacchetti' },
   arrival: { eyebrow: 'Dove lavoro', title: 'Dove lavoro', cta: 'Contatti e zona' },
 }
-
-// ---------------------------------------------------------------------------
-// Biografia (/biografia)
 
 export const BIO = {
   eyebrow: 'Biografia',
