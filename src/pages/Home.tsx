@@ -179,7 +179,7 @@ function Arrival() {
       <Frame image="marche" height="short" position="50% 55%" dim={0.25}>
         <div className="flex flex-1 flex-col items-center justify-center px-5 text-center">
           <p className="caps mb-5 text-white/85">{HOME.arrival.eyebrow}</p>
-          <FrameTitle as="h2" lines={['Dalle colline al mare']} className="!text-[clamp(2.4rem,1.2rem+4vw,5rem)]" />
+          <FrameTitle as="h2" lines={['Dalle colline al mare']} className="!text-[clamp(1.75rem,0.9rem+3.6vw,4.2rem)]" />
           <ArrowLink to="/contatti" tone="light" className="mt-8">
             {HOME.arrival.cta}
           </ArrowLink>

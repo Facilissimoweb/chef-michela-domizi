@@ -12,7 +12,7 @@ export function Section({ className, children, id, tone = 'snow', labelledBy }: 
     <section
       id={id}
       aria-labelledby={labelledBy}
-      className={cx('py-20 md:py-28', tone === 'surface' && 'bg-surface', tone === 'dusk' && 'on-dark bg-dusk text-white', className)}
+      className={cx('py-14 md:py-28', tone === 'surface' && 'bg-surface', tone === 'dusk' && 'on-dark bg-dusk text-white', className)}
     >
       <Container>{children}</Container>
     </section>

@@ -25,7 +25,7 @@
   --color-scrim: #0a0808;
 
   --text-2xs: 0.6875rem;
-  --text-hero: clamp(2.6rem, 0.9rem + 6.2vw, 6.4rem);
+  --text-hero: clamp(1.85rem, 0.8rem + 5.6vw, 6rem);
   --text-hero--line-height: 1.04;
   --text-display: clamp(2.4rem, 1.2rem + 3.6vw, 4.5rem);
   --text-display--line-height: 1.06;

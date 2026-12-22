@@ -78,7 +78,7 @@ function MenuPanel({ onClose }: { onClose: () => void }) {
                   )}
                 >
                   <span className="caps w-6 text-white/60 tabular-nums">{String(i + 1).padStart(2, '0')}</span>
-                  <span className="font-display-italic text-[34px] leading-tight transition-transform duration-[var(--duration-base)] ease-[var(--ease-out-soft)] group-hover:translate-x-2 md:text-[46px]">
+                  <span className="font-display-italic text-[24px] leading-tight transition-transform duration-[var(--duration-base)] ease-[var(--ease-out-soft)] group-hover:translate-x-2 md:text-[36px]">
                     {l.label}
                   </span>
                 </Link>

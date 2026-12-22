@@ -10,7 +10,7 @@ export function NotFound() {
       <Nav />
       <div className="flex flex-1 flex-col items-center justify-center px-5 pb-16 text-center text-white">
         <p className="caps mb-6 text-white/85">Errore 404</p>
-        <FrameTitle lines={['Pagina non trovata']} className="!text-[clamp(2.6rem,1.2rem+4.6vw,5.6rem)]" />
+        <FrameTitle lines={['Pagina non trovata']} className="!text-[clamp(1.85rem,0.9rem+4.4vw,4.8rem)]" />
         <p className="mt-6 max-w-md text-[17px] text-white/90">La pagina che cercavi non esiste o è stata spostata.</p>
         <div className="mt-9 flex flex-wrap justify-center gap-3">
           <ButtonLink to="/" variant="light">
