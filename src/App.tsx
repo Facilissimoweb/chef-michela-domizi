@@ -11,7 +11,6 @@ import { Filosofia } from './pages/Filosofia'
 import { Home } from './pages/Home'
 import { Cookie, Privacy } from './pages/Legal'
 import { NotFound } from './pages/NotFound'
-import { Pacchetti } from './pages/Pacchetti'
 import { Preventivo } from './pages/Preventivo'
 import { ServiceDetail } from './pages/ServiceDetail'
 import { Servizi } from './pages/Servizi'
@@ -45,7 +44,6 @@ function Pages() {
           <Route path="filosofia" element={<Filosofia />} />
           <Route path="eventi" element={<Eventi />} />
           
-          <Route path="pacchetti" element={<Pacchetti />} />
           <Route path="contatti" element={<Contatti />} />
           <Route path="preventivo" element={<Preventivo />} />
           <Route path="privacy" element={<Privacy />} />
