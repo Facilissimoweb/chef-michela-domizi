@@ -185,8 +185,8 @@ export const HOME = {
     eyebrow: 'Chi è la chef',
     title: 'Cucina rurale contemporanea delle Marche, senza scorciatoie.',
     body: [
-      'Chef Michela Domizi è nata nel 1976 a Civitanova Marche. Autodidatta, oltre 30 anni di esperienza in cucina, oggi è Chef Ambassador dell’Università del Territorio Marchigiano.',
-      'La sua cucina parte dalla memoria rurale: stagionalità biologica, piccoli produttori locali e nessuna chimica industriale. Il piatto identitario sono i tortellini di caccia, zafferano di Matelica e tartufo nero.',
+      'Sono nata nel 1976 a Civitanova Marche, sulla costa adriatica. Autodidatta, ho maturato oltre trent’anni di esperienza in cucina, e oggi sono Chef Ambassador dell’Università del Territorio Marchigiano.',
+      'La mia cucina nasce dalla memoria rurale delle Marche: stagionalità biologica, piccoli produttori locali e il rifiuto della chimica industriale. Il piatto identitario sono i tortellini di caccia, zafferano di Matelica e tartufo nero.',
     ],
     cta: 'Leggi la biografia',
     stats: [
@@ -209,18 +209,18 @@ export const HOME = {
 
 export const BIO = {
   eyebrow: 'Biografia',
-  title: 'Oltre 30 anni di cucina, una vita nelle Marche.',
-  intro: 'Chef Michela Domizi è nata nel 1976 a Civitanova Marche. Oltre 30 anni di esperienza in cucina, tutti da autodidatta. Oggi è Chef Ambassador dell’Università del Territorio Marchigiano.',
+  title: 'Oltre trent’anni di cucina, una vita nelle Marche.',
+  intro: 'Sono nata nel 1976 a Civitanova Marche, sulla costa adriatica. Autodidatta, ho maturato oltre trent’anni di esperienza in cucina, e oggi sono Chef Ambassador dell’Università del Territorio Marchigiano. Portare la cucina marchigiana oltre i confini della regione è il mio onore e la mia missione.',
   image: 'ritratto' as ImageKey,
   image2: 'biografia' as ImageKey,
   timeline: [
-    { year: '1976', title: 'Civitanova Marche', body: 'Nasco nel 1976 a Civitanova Marche, sulla costa adriatica. La cucina di casa e la memoria rurale delle colline sono il primo libro di ricette.' },
-    { year: 'Anni ’90', title: 'Bar e marketing', body: 'Lavoro nel mondo dei bar e del marketing. Sono anni di contatto con il pubblico e con i prodotti del territorio, lontani ma non troppo dalla cucina.' },
-    { year: '2013', title: 'La Sella di Pitino', body: 'Nel 2013 arrivo a La Sella di Pitino, tra le colline. È qui che la cucina rurale contemporanea diventa il mio linguaggio.' },
-    { year: 'Oggi', title: 'Chef Ambassador', body: 'Oggi sono chef autodidatta e Chef Ambassador dell’Università del Territorio Marchigiano. Lavoro tra Macerata e Civitanova Marche e porto la cucina marchigiana anche fuori regione.' },
+    { year: '1976', title: 'Civitanova Marche', body: 'Nasco nel 1976 a Civitanova Marche, sulla costa adriatica. La cucina di casa e la memoria rurale delle colline sono il mio primo libro di ricette, il fondamento di tutto ciò che ho costruito.' },
+    { year: 'Anni ’90', title: 'Bar e marketing', body: 'Lavoro nel mondo dei bar e del marketing. Sono anni di contatto con il pubblico e con i prodotti del territorio, un apprendistato prezioso per la cucina che verrà.' },
+    { year: '2013', title: 'La Sella di Pitino', body: 'Nel 2013 giungo a La Sella di Pitino, tra le colline marchigiane. È qui che la cucina rurale contemporanea diventa il mio linguaggio, il mio segno distintivo.' },
+    { year: 'Oggi', title: 'Chef Ambassador', body: 'Oggi sono chef autodidatta e Chef Ambassador dell’Università del Territorio Marchigiano. Lavoro tra Macerata e Civitanova Marche, e porto la cucina marchigiana anche oltre i confini della regione.' },
   ],
   dishTitle: 'Il piatto identitario',
-  dish: 'Tortellini di caccia, zafferano di Matelica e tartufo nero: la memoria rurale delle Marche in un piatto contemporaneo.',
+  dish: 'Tortellini di caccia, zafferano di Matelica e tartufo nero: la memoria rurale delle Marche in un piatto contemporaneo. È il piatto che meglio racconta la mia cucina.',
 }
 
 // ---------------------------------------------------------------------------
