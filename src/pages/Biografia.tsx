@@ -8,7 +8,7 @@ import { BIO, HOME } from '../content'
 import { useDocumentTitle } from '../lib/useDocumentTitle'
 
 export function Biografia() {
-  useDocumentTitle('Biografia', 'Chef Michela Domizi, nata nel 1976 a Civitanova Marche: oltre 30 anni di cucina, da autodidatta a Chef Ambassador dell’Università del Territorio Marchigiano.')
+  useDocumentTitle('Biografia', 'Chef Michela Domizi, nata nel 1976 a Civitanova Marche: oltre 30 anni di cucina, Chef Ambassador dell’Università del Territorio Marchigiano.')
   return (
     <>
       <PageHero image="ritratto" eyebrow={BIO.eyebrow} title={['Chef Michela Domizi']} intro={BIO.intro} position="50% 35%" />
@@ -18,7 +18,7 @@ export function Biografia() {
             <SectionHeading id="bio-h" eyebrow="La storia" title={BIO.title} />
             <div className="mt-8 grid gap-5 text-[17px] leading-relaxed text-muted">
               <p>{BIO.intro}</p>
-              <p>La mia cucina nasce dalla campagna e dalla memoria rurale delle Marche: materie prime di stagione, piccoli produttori locali e il rifiuto della chimica industriale.</p>
+              <p>Nata nel 1976 e cresciuta respirando l’autentico senso di ospitalità dell’hotel e ristorante di famiglia a Civitanova Marche, la mia vita è stata indissolubilmente legata ai gesti, ai ritmi e alla dedizione sacra della cucina tradizionale.</p>
             </div>
             <div className="mt-10 grid grid-cols-2 gap-x-8 gap-y-8 md:grid-cols-4">
               {HOME.about.stats.map((s) => (
