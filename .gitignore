@@ -1,0 +1,41 @@
+# Dipendenze
+node_modules
+
+# Build e cache
+dist
+.wrangler
+.vite
+*.tsbuildinfo
+coverage
+
+# Lockfile generato da bun install
+bun.lock
+
+# Segreti e ambiente (restano solo gli esempi)
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+*.pem
+*.key
+*.p12
+
+# File multimediali pesanti non destinati al repo
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+*.tar.gz
+*.psd
+*.ai
+*.tiff
+*.tif
+*.heic
+
+# Sistema e log
+.DS_Store
+Thumbs.db
+*.log
