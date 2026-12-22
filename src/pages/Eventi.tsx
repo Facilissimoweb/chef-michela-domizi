@@ -10,10 +10,10 @@ import { cx } from '../lib/cx'
 import { useDocumentTitle } from '../lib/useDocumentTitle'
 
 export function Eventi() {
-  useDocumentTitle('Eventi e cene', 'Cene private a domicilio, eventi e catering d’autore, cooking class e showcooking con Chef Michela Domizi nelle Marche.')
+  useDocumentTitle('Eventi e cene', 'Cene private a domicilio, eventi, cooking class, showcooking e cene a quattro mani con Chef Michela Domizi nelle Marche.')
   return (
     <>
-      <PageHero image="catering" eyebrow="Eventi e cene" title={['A tavola', 'con me']} intro="Cene private a domicilio, eventi e catering d’autore, cooking class e showcooking. Ogni proposta è costruita su misura." position="50% 50%" />
+      <PageHero image="catering" eyebrow="Eventi e cene" title={['A tavola', 'con me']} intro="Cene private a domicilio, eventi, cooking class, showcooking e cene a quattro mani. Ogni proposta nasce dal confronto con te, dalla stagione e dai produttori delle Marche." position="50% 50%" />
       {EVENT_FORMATS.map((v, i) => (
         <Section key={v.id} tone={i % 2 ? 'surface' : 'snow'} labelledBy={`format-${v.id}`}>
           <div className={cx('grid items-center gap-12 md:grid-cols-2 md:gap-20', i % 2 === 1 && 'md:[&>*:first-child]:order-2')}>
@@ -32,14 +32,15 @@ export function Eventi() {
                 ))}
               </ul>
               <ArrowLink to={`/preventivo?servizio=${v.id === 'cene-private' ? 'chef-privato' : 'eventi'}`} className="mt-8">
-                Richiedi preventivo
+                Richiedi preventivo: data, luogo, ospiti, occasione
               </ArrowLink>
+              <p className="mt-4 text-sm text-muted">Ti rispondo personalmente via email o WhatsApp con una proposta. Il preventivo è gratuito e senza impegno.</p>
             </Reveal>
           </div>
         </Section>
       ))}
       <Section tone="dusk" labelledBy="classes-h">
-        <SectionHeading id="classes-h" tone="light" eyebrow="Cooking class e format" title="Imparare, guardare, condividere" intro="Lezioni di cucina marchigiana, showcooking e cene a quattro mani. Anche per gruppi aziendali e team building." />
+        <SectionHeading id="classes-h" tone="light" eyebrow="Cooking class e format" title="Imparare, guardare, condividere" intro="Cooking class e team building, showcooking dal vivo e cene a quattro mani: formule modulari, definite in base a spazio, ospiti e obiettivi." />
         <div className="mt-12 grid gap-10 md:grid-cols-3 md:gap-8">
           {COOKING_CLASSES.map((c) => (
             <Reveal key={c.id} className="group">
@@ -52,8 +53,9 @@ export function Eventi() {
         </div>
         <div className="mt-12 flex flex-wrap gap-6">
           <ArrowLink to="/preventivo?servizio=eventi" tone="light">
-            Richiedi preventivo
+            Richiedi preventivo: data, luogo, ospiti, occasione
           </ArrowLink>
+          <p className="mt-4 text-sm text-white/70">Ti rispondo personalmente via email o WhatsApp con una proposta. Il preventivo è gratuito e senza impegno.</p>
           <ArrowLink to="/esperienze" tone="light">
             Tutte le esperienze
           </ArrowLink>

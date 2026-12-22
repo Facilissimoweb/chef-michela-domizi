@@ -12,7 +12,7 @@ export function ImagePlaceholder({ label, className, style }: { label: string; c
       className={cx('flex items-center justify-center bg-frost p-4 text-center', className)}
       style={style}
     >
-      <span className="caps max-w-[24ch] text-muted">[DA FORNIRE: foto — {label}]</span>
+      <span className="caps max-w-[24ch] text-muted">{label}</span>
     </div>
   )
 }

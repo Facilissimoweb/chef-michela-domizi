@@ -247,8 +247,8 @@ export const EVENT_FORMATS: EventFormat[] = [
     kind: 'A casa tua · su richiesta',
     image: 'cenaPrivata',
     detail: 'piatto',
-    description: 'Una cena privata nella tua casa, cucinata da me con i prodotti delle Marche. Il menù nasce da un confronto con te: stagione, gusti e occasione. Io porto la cucina, tu la tavola.',
-    includes: ['Menù su misura', 'Spesa dai piccoli produttori locali', 'Cucina e servizio a domicilio'],
+    description: 'Menu su misura, spesa dai piccoli produttori locali e preparazione sul posto. Io mi occupo della cucina, tu prepari la casa e la tavola.',
+    includes: ['Menù su misura', 'Spesa dai piccoli produttori locali', 'Preparazione sul posto'],
   },
   {
     id: 'catering-eventi',
@@ -256,8 +256,8 @@ export const EVENT_FORMATS: EventFormat[] = [
     kind: 'Aziende, matrimoni, feste',
     image: 'catering',
     detail: 'showcooking',
-    description: 'Catering d’autore per eventi aziendali, matrimoni e feste private. Ogni proposta racconta il territorio: cucina rurale contemporanea, materie prime stagionali e cura del servizio.',
-    includes: ['Proposta di menù su misura', 'Coordinamento dei produttori', 'Preparazione e servizio in loco'],
+    description: 'Proposte gastronomiche per aziende, matrimoni e ricorrenze, costruite su materie prime di stagione e coordinamento con i fornitori.',
+    includes: ['Proposta gastronomica', 'Materie prime di stagione', 'Coordinamento con i fornitori'],
   },
 ]
 
@@ -266,15 +266,15 @@ export const COOKING_CLASSES: { id: string; name: string; image: ImageKey; durat
     id: 'cooking-class',
     name: 'Cooking Class e Team Building',
     image: 'cookingClass',
-    duration: 'Durata da concordare',
-    description: 'Lezione di cucina marchigiana con pasta fatta a mano e prodotti di stagione. Adatta anche ai gruppi aziendali come attività di team building.',
+    duration: 'Su richiesta',
+    description: 'Lezione di cucina marchigiana con pasta fatta a mano e prodotti di stagione. Per gruppi aziendali e team building.',
   },
   {
     id: 'showcooking',
     name: 'Showcooking',
     image: 'showcooking',
-    duration: 'Durata da concordare',
-    description: 'Dimostrazione dal vivo davanti al pubblico: dalla materia prima al piatto finito, con racconto dei produttori e del territorio.',
+    duration: 'Su richiesta',
+    description: 'Dimostrazione dal vivo: dalla materia prima al piatto finito, con racconto dei produttori.',
   },
   {
     id: 'quattro-mani',
